@@ -15,6 +15,11 @@ class CalculatriceTest {
     }
 
     @Test
+    void additionneDesNombresNegatifs() {
+        assertEquals(-5, calculatrice.additionner(-2, -3));
+    }
+
+    @Test
     void soustraitDeuxNombres() {
         assertEquals(4, calculatrice.soustraire(7, 3));
     }
