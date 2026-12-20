@@ -50,3 +50,20 @@ Aucune plateforme distante (GitHub, GitLab) n'a été utilisée.
 ## Contributeurs
 
 - Samuel Kakou
+## Projet Maven (activité 2 : intégration continue)
+
+Le dépôt contient aussi un petit projet Java construit avec Maven. Jenkins le récupère et le construit à chaque nouveau commit.
+
+| Chemin | Rôle |
+|---|---|
+| `pom.xml` | Configuration Maven (Java 21, JUnit 5) |
+| `src/main/java/ci/devops/Calculatrice.java` | Code de l'application |
+| `src/test/java/ci/devops/CalculatriceTest.java` | Tests unitaires (5 tests) |
+
+Construire et tester en local (JDK 21 et Maven 3.9 ou plus récent) :
+
+```bash
+mvn clean package
+```
+
+Les tests s'exécutent, puis le fichier `target/calculatrice-ci-1.0.0-SNAPSHOT.jar` est créé.
