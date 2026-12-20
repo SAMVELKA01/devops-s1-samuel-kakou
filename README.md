@@ -23,7 +23,7 @@ Il contient une mini-charte de collaboration et montre un travail par branche, a
 Cloner le dépôt :
 
 ```bash
-git clone /c/devops-s1/partie-b/central/devops-s1-samuel-kakou.git
+git clone https://github.com/SAMVELKA01/devops-s1-samuel-kakou.git
 cd devops-s1-samuel-kakou
 ```
 
@@ -44,12 +44,14 @@ git push -u origin feature/nom-de-la-fonctionnalite
 
 ## Dépôt distant
 
-Le dépôt central est un dépôt bare local : `C:/devops-s1/partie-b/central/devops-s1-samuel-kakou.git`.
-Aucune plateforme distante (GitHub, GitLab) n'a été utilisée.
+Dépôt GitHub public : https://github.com/SAMVELKA01/devops-s1-samuel-kakou (remote `origin`).
+
+Pendant l'activité 1, le dépôt central était un dépôt bare local, conservé sous le nom de remote `central-local`. Pour l'activité 2, le dépôt a été publié sur GitHub afin que Jenkins puisse le récupérer.
 
 ## Contributeurs
 
 - Samuel Kakou
+
 ## Projet Maven (activité 2 : intégration continue)
 
 Le dépôt contient aussi un petit projet Java construit avec Maven. Jenkins le récupère et le construit à chaque nouveau commit.
