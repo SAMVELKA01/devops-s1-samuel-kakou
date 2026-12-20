@@ -14,7 +14,7 @@ public class Calculatrice {
     }
 
     public int multiplier(int a, int b) {
-        int resultat = a * b
+        int resultat = a * b;
         return resultat;
     }
 
