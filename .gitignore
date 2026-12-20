@@ -1,0 +1,2 @@
+# Dossier de build Maven : regenere a chaque build, ne pas versionner
+target/
